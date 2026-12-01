@@ -348,9 +348,6 @@ form.addEventListener('submit', async function (event) {
             drawPoint(r);
         })
 
-        const tbody = document.getElementById('resultsBody');
-        tbody.innerHTML = '';
-
         responseData.forEach(function (r) {
             addRowToTable(r);
         })
