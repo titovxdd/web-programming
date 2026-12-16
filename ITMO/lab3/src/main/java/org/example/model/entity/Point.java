@@ -1,3 +1,5 @@
+package org.example.model.entity;
+
 public class Point {
     public float x;
     public float y;
